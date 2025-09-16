@@ -1,0 +1,223 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D6138407-D189-1871-7F85-313A4290BDE9" name="PERSONA">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[Supertipo de PACIENTE y MEDICO; RUT como AK.]]></commentInRDBMS>
+<generatorID>76678FB8-5782-05B3-D8D9-CCB5EC86603E</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_persona" id="77C5BFF5-CA37-CF07-973D-7AE666834487">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>72C3F198-90DC-F736-4F4A-CC39CDFA62EC</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="5B488042-D7CE-843A-91A2-EC66573D8A0D">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>0AF1BF41-7E76-05BE-1C5E-DEF64574B589</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<constraintName>CK_PERSONA_RUT</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;0&quot;" description=""/>
+<valueDef value="&quot;1&quot;" description=""/>
+<valueDef value="&quot;2&quot;" description=""/>
+<valueDef value="&quot;3&quot;" description=""/>
+<valueDef value="&quot;4&quot;" description=""/>
+<valueDef value="&quot;5&quot;" description=""/>
+<valueDef value="&quot;6&quot;" description=""/>
+<valueDef value="&quot;7&quot;" description=""/>
+<valueDef value="&quot;8&quot;" description=""/>
+<valueDef value="&quot;9&quot;" description=""/>
+<valueDef value="&quot;K&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombres" id="66BCFFF8-6550-53AD-B4AF-094EE390BCB9">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>720CD1F4-235C-B791-9D7C-E601F5B5D30C</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="apellidos" id="D6F31F68-747F-6B25-4C8E-2D0687EA278D">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>A1B54900-0739-5D9A-D62D-42154409737F</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="sexo" id="ECE6CFB9-970A-E3FE-0BF2-4AFA50232512">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>AE92E0A9-1865-0358-7236-1672074F0942</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_nacimiento" id="2BFB376B-B477-6D74-128F-5D17D7EDFC9A">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>72AFD288-6F45-60A1-C51D-A626073B4D7F</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DIRECCION" id="286BE9A2-83CA-31CF-DF59-DA7ED88BE8B7">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>CF2C4103-6773-D63E-AFA9-CE9EADF479D1</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>120 CHAR</dataTypeSize>
+<ownDataTypeParameters>120 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_persona" id="74E29BCB-CA3A-73FE-58FF-DF29F4E4B9AB">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>39B740CB-B2B5-54ED-7619-502E014CEF97</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="813E370A-87DA-BBB2-EE88-906D8E586791">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>BD2A8FCC-51C6-5FE0-81A1-B4D321E28F3C</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>120 CHAR</dataTypeSize>
+<ownDataTypeParameters>120 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono" id="AD23A068-6476-7003-C243-240F7ED73B60">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>9713A417-FA4B-600F-3BC6-C49538CE13A9</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_comuna" id="B2A3DDE1-8F54-04EE-A592-DEB41B3232A3">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:53:09 UTC</createdTime>
+<generatorID>056BF0A2-6AA3-0175-0B73-4D2079C3B7CF</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>26EB0F49-FA4D-A197-E109-F00CFCFD3274</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="67D93CA6-9CA0-CCD2-3B2A-F50154739ABA" name=" PK_PERSONA">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>8750151F-8A23-BB0B-F534-BD7D5EB1F5AC</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>77C5BFF5-CA37-CF07-973D-7AE666834487</newElementsIDs>
+<usedAttributes>
+<attributeRef>77C5BFF5-CA37-CF07-973D-7AE666834487</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="0FC31C25-C17A-3910-EAF0-877C6C71DCBD" name="UK_PERSONA_RUT">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>DF210E02-4932-AECF-3787-4181A403074F</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="false"/>
+</engineerTo>
+<newElementsIDs>5B488042-D7CE-843A-91A2-EC66573D8A0D</newElementsIDs>
+<usedAttributes>
+<attributeRef>5B488042-D7CE-843A-91A2-EC66573D8A0D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

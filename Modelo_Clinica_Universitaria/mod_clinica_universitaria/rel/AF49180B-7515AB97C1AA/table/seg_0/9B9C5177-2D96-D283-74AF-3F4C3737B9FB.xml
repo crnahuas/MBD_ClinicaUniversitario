@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9B9C5177-2D96-D283-74AF-3F4C3737B9FB" name="COMUNA">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>EF910447-88D9-8773-EB5E-883A889C0759</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_comuna" id="E2A45388-905E-CD60-E2C2-2F571871D074">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>DA03A1AE-3BDC-F4B2-0B98-BF53DE092F24</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REGION_id_region" id="AEB51A89-2AD4-9493-D276-04275B0A5825">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>0875555A-651A-C69B-A9FD-25F39B4885B8</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B4F0D961-7A28-FA01-DD84-B656E90389AA" referredColumn="B93867F5-4032-7559-497B-A0E3A12B9606"/>
+</associations>
+</Column>
+<Column name="nombre" id="5C6B5543-5D52-E7C4-0E29-DEDFA938BB75">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>82DC4629-4132-170E-8BB3-DA2ED4E8C092</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B57155AA-5F17-5A33-5EB2-AFF380D67736" name="COMUNA_PK">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>9907324F-66CC-A823-4C6D-7A5A0161214C</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E2A45388-905E-CD60-E2C2-2F571871D074"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0C18DB4F-F76E-3C20-7648-582FABECA9DB" name="COMUNA_nombre_UN">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-16 01:36:29 UTC</createdTime>
+<generatorID>81673BAD-322D-9B98-D58C-E6CE2456E739</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5C6B5543-5D52-E7C4-0E29-DEDFA938BB75"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BA557F16-51FB-EDEB-9D18-615A8DD4D487" name="UX_COMUNA_NOMBRE">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>2E3DBE1C-587E-088B-70D1-815CB2D2CB4E</importedID>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5C6B5543-5D52-E7C4-0E29-DEDFA938BB75"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="312D7DE0-4197-1068-4926-AFBAADD93B3E" name="IX_COMUNA_REGION">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>5C0BA2EB-68CC-6C0C-8B16-E8D86729817E</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AEB51A89-2AD4-9493-D276-04275B0A5825"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F0C1C772-8530-77B3-C835-FBC4E04DB0F4" name="COMUNA_REGION_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AEB51A89-2AD4-9493-D276-04275B0A5825"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

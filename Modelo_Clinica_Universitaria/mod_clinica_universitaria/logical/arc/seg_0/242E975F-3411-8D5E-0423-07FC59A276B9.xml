@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="242E975F-3411-8D5E-0423-07FC59A276B9" name="Arc_2">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-16 01:35:32 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<entity>AFB9CB40-BC45-CEE2-7A28-BD40E5D96A52</entity>
+<relations>
+<relationID>544E65D1-B0CE-31F1-C2F4-08F4F5CC8011</relationID>
+<relationID>4E2C1F1E-5E6E-CDF4-B17E-5CB7AE923FE2</relationID>
+<relationID>14980DE5-A553-99CB-394A-E186A8A00067</relationID>
+<relationID>0CFF9FFB-8A42-8A15-AE14-97FBD91AF7FF</relationID>
+</relations>
+</Arc>

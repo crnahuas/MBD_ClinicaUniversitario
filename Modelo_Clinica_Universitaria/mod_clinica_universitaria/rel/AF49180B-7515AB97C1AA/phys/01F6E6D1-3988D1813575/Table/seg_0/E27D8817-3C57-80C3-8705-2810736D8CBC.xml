@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="MEDICO" directorySegmentName="seg_0" id="E27D8817-3C57-80C3-8705-2810736D8CBC">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_AFP" id="135E6EE7-C521-3CF9-72AE-7FE35C1FC711">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_UNIDAD" id="33B0EA30-3637-5C79-D419-7D5F3140679F">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_SUPERVISOR" id="4C7DFA8E-4F90-003D-F730-0C0B3415F381">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_ESPECIALIDAD" id="EE47EBAD-7190-E200-6E78-BD9F50985928">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FECHA_INGRESO" id="F11B562C-5DB4-708F-96CF-2D143137B0CA">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_SALUD" id="F8203B6F-4A40-EE35-3900-D1C5233D6CFE">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PERSONA" id="FAC5AA52-E7C2-946F-285B-12DA0DE0A1A0">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_MEDICO_SUPERVISOR" id="15DA84CF-223B-FA6E-3C1F-6EB21917226F">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_MEDICO_UNIDAD" id="725EA2B2-6FA6-0E35-A48B-7A0AB042667B">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_MEDICO_ESPECIALIDAD" id="78370842-9A20-9F9C-58EF-FFC6003F24EA">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_MEDICO_AFP" id="C04DCA33-AC73-1373-9127-87E2689E008A">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_MEDICO_SALUD" id="C38C70B7-5480-5579-FD7E-E4BF9D075FB4">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_MEDICO_SUPERVISOR" id="019FB7DC-3592-CAB9-3B4E-8A4BEA2A1F79">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_MEDICO_ESPECIALIDAD" id="0A29552D-AAA4-984D-35A7-EE950A18C8CC">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_MEDICO_UNIDAD" id="64E6476A-F1AE-2A8A-A6D5-5B8FCCA1274B">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_MEDICO_AFP" id="B96CBF0E-35B8-A153-A970-D87C7CBEB148">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_MEDICO_PERSONA" id="DA74A373-A349-A678-E51C-870AE2BFEE0F">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_MEDICO_SALUD" id="FEEFE9FA-D74F-1C35-5E0C-5DCC3CE5CD37">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="MEDICO_PK" id="32BCE001-3121-6D71-E29F-9BF2E59A3B43">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="D4C24F86-4EEA-E1D8-AB79-3AF304840423" mainViewID="3377856A-F36A-1448-BF63-672EE3BD4126">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:24:57 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

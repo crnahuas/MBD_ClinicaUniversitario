@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C6B823CB-B3C4-31A1-BE59-6E6BDCB5D875" name="AFP">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>EE7FCB57-2057-E5FB-C562-2A77F08B41B3</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>AFB9CB40-BC45-CEE2-7A28-BD40E5D96A52</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_afp" id="E2614131-8249-61CE-F4EF-9F9E344D06F9">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>75421ADF-11E0-FD67-D978-1A4E061A1317</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="codigo" id="395720CD-27CF-789D-CFEE-994D1D3BB35C">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>E124316A-553A-6A26-B246-5EFE0E27C9AE</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="90D4B6C6-6065-765A-26C9-0FFEBC13EEC1">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>700E4994-94BB-8002-F242-C8D8D20939A7</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="56D28D33-EDC5-9D09-A4F2-16BEFECD2D54" name="PK_AFP">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>0B2B2BAF-7019-1B19-6698-64A2C3D113E5</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>E2614131-8249-61CE-F4EF-9F9E344D06F9</newElementsIDs>
+<usedAttributes>
+<attributeRef>E2614131-8249-61CE-F4EF-9F9E344D06F9</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="D5B86307-8C7C-91DB-424C-4FAB61EBD0EF" name="UK_CODIGO_AFP">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 20:07:14 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="false"/>
+</engineerTo>
+<newElementsIDs>395720CD-27CF-789D-CFEE-994D1D3BB35C</newElementsIDs>
+<usedAttributes>
+<attributeRef>395720CD-27CF-789D-CFEE-994D1D3BB35C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B4F0D961-7A28-FA01-DD84-B656E90389AA" containerWithKeyObject="9B9C5177-2D96-D283-74AF-3F4C3737B9FB" localFKIndex="F0C1C772-8530-77B3-C835-FBC4E04DB0F4" name="COMUNA_REGION_FK">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>11F9877D-9868-B5C5-C168-E6A9EA69EDB0</importedID>
+<referredTableLongName>REGION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E660E99A-672B-9CF3-C88D-03BA7C3EB3FE</referredTableID>
+<keyObject>5899D53D-60DD-3537-8432-06E1A4C38144</keyObject>
+<referredKeyID>5899D53D-60DD-3537-8432-06E1A4C38144</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_region</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

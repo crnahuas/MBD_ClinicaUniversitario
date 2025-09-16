@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2B0A5DDA-E118-FE2D-2FE6-749B9D8397DB" name="EXAMEN">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>4AF7FE3C-1013-8EFF-F04D-E06452278611</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_examen" id="C1A65028-13DB-CC9C-4D52-925F4BA87004">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>F17D2215-0A3F-27F4-0184-A2000ED1AE56</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="codigo" id="3E5E79AF-B52E-085D-7891-813B98131834">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>0AFF5DCB-A01F-584C-5CA8-23B3704EAD48</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="5E9A3182-49CD-E99B-7AF5-B7485078E644">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>1CD05A93-2D1F-127F-746A-0E8BE66B73F5</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>120 CHAR</dataTypeSize>
+<ownDataTypeParameters>120 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_muestro" id="91CB3B49-E899-CD61-D6E5-9E6EDC74C1AB">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>3FD292D9-C319-B73D-6FE5-10FF56483979</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="preparacion" id="8877F74F-85D7-B2E3-879B-8FE31CFECB80">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>4EC68344-46A0-E775-6DEF-EAEA0D3451CE</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5F44E2DA-17BD-7F98-6D3D-4758ED0715B9" name=" PK_EXAMEN">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>456C9ADB-D9F1-530B-3524-A941E31EA7D4</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>C1A65028-13DB-CC9C-4D52-925F4BA87004</newElementsIDs>
+<usedAttributes>
+<attributeRef>C1A65028-13DB-CC9C-4D52-925F4BA87004</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="A5A967EA-7AD0-A6FB-43D0-28367EA4412F" name="UK_EXAMEN_CODIGO">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>C235699E-6A4C-9FA9-8B42-AD6E6BED7479</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<newElementsIDs>3E5E79AF-B52E-085D-7891-813B98131834</newElementsIDs>
+<usedAttributes>
+<attributeRef>3E5E79AF-B52E-085D-7891-813B98131834</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

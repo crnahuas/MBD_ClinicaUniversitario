@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AFB9CB40-BC45-CEE2-7A28-BD40E5D96A52" name="MEDICO">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>E27D8817-3C57-80C3-8705-2810736D8CBC</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_persona" id="72B7F33C-82E7-34F6-3DFF-06665B11CDB9">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>FA05D1BC-62A9-7A16-CA0F-768ACD44CCE4</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<referedAttribute>77C5BFF5-CA37-CF07-973D-7AE666834487</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_ingreso" id="A184F2A6-7778-7226-0552-01DC17FC3B98">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>F11B562C-5DB4-708F-96CF-2D143137B0CA</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_especialidad" id="04B90648-F62A-34FC-27A5-C80F9CA5E196">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>0C8CC2FF-2313-FD8D-378F-3067DFE8F96A</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<referedAttribute>B248EE71-8291-1FA4-CA72-791E5C7A006C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_persona1" id="FFF82EDF-57E5-CA48-2C2F-078053164917">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>0CFF9FFB-8A42-8A15-AE14-97FBD91AF7FF</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>72B7F33C-82E7-34F6-3DFF-06665B11CDB9</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="94531E6E-E5F4-9839-1234-68B250B6D4EE" name="MEDICO PK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>32BCE001-3121-6D71-E29F-9BF2E59A3B43</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>72B7F33C-82E7-34F6-3DFF-06665B11CDB9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C7CB4291-782C-D9F0-64ED-3022A699888F" containerWithKeyObject="E27D8817-3C57-80C3-8705-2810736D8CBC" localFKIndex="64E6476A-F1AE-2A8A-A6D5-5B8FCCA1274B" name="FK_MEDICO_UNIDAD">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>C6AD1B21-F86E-E9FC-200A-81DF7A44372A</importedID>
+<referredTableLongName>UNIDAD</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>356E91F9-73BF-218F-F1A4-D96650788C7D</referredTableID>
+<keyObject>37A979AC-37EA-4346-F810-08A31ADD052C</keyObject>
+<referredKeyID>37A979AC-37EA-4346-F810-08A31ADD052C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_UNIDAD</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

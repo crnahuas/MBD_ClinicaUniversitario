@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_MEDICO_SUPERVISOR" directorySegmentName="seg_0" id="0CFF9FFB-8A42-8A15-AE14-97FBD91AF7FF">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>49570469-A533-1F6E-7F02-4080F1FA002C</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<targetPk>94531E6E-E5F4-9839-1234-68B250B6D4EE</targetPk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>AFB9CB40-BC45-CEE2-7A28-BD40E5D96A52</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>AFB9CB40-BC45-CEE2-7A28-BD40E5D96A52</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

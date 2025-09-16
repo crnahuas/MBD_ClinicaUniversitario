@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="6966F2B1-D648-B67F-63B3-EF164BEA4A4F" name="FKArc_1">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-16 01:36:29 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>E27D8817-3C57-80C3-8705-2810736D8CBC</table>
+<fkeys>
+<fkeyID>B8214FD6-923F-72F3-7603-8D938DBB6921</fkeyID>
+<fkeyID>FF237E25-06FD-3988-BA44-449EFF4E3669</fkeyID>
+<fkeyID>8084F0C3-EB4C-F329-51C5-BD1BB640063E</fkeyID>
+</fkeys>
+</FKArc>

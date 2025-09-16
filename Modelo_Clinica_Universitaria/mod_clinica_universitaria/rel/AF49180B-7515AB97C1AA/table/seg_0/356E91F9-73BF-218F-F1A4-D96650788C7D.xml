@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="356E91F9-73BF-218F-F1A4-D96650788C7D" name="UNIDAD">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>EE6D3703-1819-8352-20C2-06E65AD9EEDA</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_unidad" id="9C793A1F-77F5-16A8-F2B2-31D74EFE4906">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>1E6FF72E-3CBE-C545-16A1-9B39F63D592A</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="FC6C150E-505F-0904-7496-27265A7D1029">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>028AF17D-D927-479D-6625-349E9BCA6AF7</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>CE839733-A0E2-3710-2AFE-BED915476695</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_persona" id="D7831EED-7948-C235-A5A5-162DDD1E342A">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-16 01:36:29 UTC</createdTime>
+<generatorID>72B7F33C-82E7-34F6-3DFF-06665B11CDB9</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B8214FD6-923F-72F3-7603-8D938DBB6921" referredColumn="FAC5AA52-E7C2-946F-285B-12DA0DE0A1A0"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3AB1609D-1E42-4A59-B51A-96598CF1EF5C" name="UNIDAD_PKv1">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-16 01:36:29 UTC</createdTime>
+<generatorID>94531E6E-E5F4-9839-1234-68B250B6D4EE</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D7831EED-7948-C235-A5A5-162DDD1E342A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="37A979AC-37EA-4346-F810-08A31ADD052C" name="UNIDAD_PK">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>D0F4F99B-396B-FB5C-74D4-2B32A5E11EE3</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9C793A1F-77F5-16A8-F2B2-31D74EFE4906"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FD49B833-F76B-4153-2818-E831F6EDB82F" name="UNIDAD_MEDICO_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-16 01:36:29 UTC</createdTime>
+<generatorID>544E65D1-B0CE-31F1-C2F4-08F4F5CC8011</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D7831EED-7948-C235-A5A5-162DDD1E342A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_UNIDAD_NOMBRE" directorySegmentName="seg_0" id="D39E044A-5B31-34E1-199E-CD74259504AF">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>F7E1662E-0991-4B9A-AC8B-FBBD7E8F84A1</importedID>
+<rule><![CDATA[NOMBRE IN ('Medicina General','Salud Mental','Laboratorio Clínico')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

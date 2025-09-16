@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_PERSONA_COMUNA" directorySegmentName="seg_0" id="056BF0A2-6AA3-0175-0B73-4D2079C3B7CF">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>DA891498-0213-870C-2C9B-920EDE4A6E23</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<sourcePk>F15330CA-1C9C-7E7D-4E8D-FADFBB11D85C</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9969FAB9-5791-A6F9-BB3D-22863D6A690B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D6138407-D189-1871-7F85-313A4290BDE9</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

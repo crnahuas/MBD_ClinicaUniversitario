@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_SOL_EX_ATENCION" directorySegmentName="seg_0" id="469FB45A-EE2E-9695-C329-EA0B010A917C">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:32:21 UTC</createdTime>
+<generatorID>869764C7-321B-F7B3-6D0A-5C1DD4613C26</generatorID>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<engineerTo>
+<item key="AF49180B-7A48-55CD-6819-7515AB97C1AA" value="true"/>
+</engineerTo>
+<sourcePk>D7736C67-153C-2073-2BC4-4D62379DEB59</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>41F6AF4E-3419-D751-BC83-A64E09A0FCCD</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A3B2F232-3DFD-29AB-54FA-975FC1845C67</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

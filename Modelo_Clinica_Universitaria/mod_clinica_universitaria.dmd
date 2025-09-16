@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="mod_clinica_universitaria" id="BA500D6B-6904-8DA6-E15E-EEAFA42BAE19" version="3.5">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:24:57 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>BA500D6B-6904-8DA6-E15E-EEAFA42BAE19</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="6FACDA0C-6C2D-30CA-CCC5-5DCEB26CA7BB">
+<designStoragePath>/ddl_completo_corregido</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

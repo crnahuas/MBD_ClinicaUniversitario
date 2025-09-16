@@ -1,0 +1,183 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="814635E7-3E79-C678-AF5E-75C57E39E090" name="RESULTADO_EXAMEN">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<commentInRDBMS><![CDATA[Resultado (0..1) por SOLICITUD_EXAMEN; validador opcional.]]></commentInRDBMS>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>559B60A9-DB51-B7D4-C904-419F28875910</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_resultado" id="3A5F0FC1-C775-33F2-67E2-85D675BCB580">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>9573A739-3920-79B1-0FEA-21C90DBC4975</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>C7ACCBC7-C87A-3A14-F61B-CE19F07D00E0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SOLICITUD_EXAMEN_id_solicitud" id="23431006-ED76-42A1-CEAF-04C926BD9D32">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>2FAB9830-BDEB-F48F-5576-4106A959C406</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F83BBBA2-77AC-7A13-0E38-B2E73B88757A" referredColumn="D54C6C27-73AE-967E-D9AB-8ECF965D5425"/>
+</associations>
+</Column>
+<Column name="fecha_resultado" id="9448136D-AFBC-0887-793A-47566C008ABB">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>5F465E83-D955-3B54-0401-655E941CFB8D</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>7917264C-9642-F3C2-9A5F-77BDDFC8BBF8</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="valor" id="68FD9524-053B-B2AB-985A-358C4769B717">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>C4873A78-8B8D-88AD-44BA-E46FDE301C36</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>F4D31933-DC80-3944-2289-D8466A3C035B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="unidad" id="970CC3C0-3CAE-E5F4-D72D-F2D833757BFC">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>4958E798-DBD6-20F6-5BDC-2D522713DC68</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>09EBD523-F677-D32A-C144-0A47D09102EE</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observaciones" id="13741CE1-A7DE-18A5-C2C9-10A52F6235BC">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>5E76E092-114E-6D3B-0CF5-046E52C87217</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>4E0473B2-C942-F533-FA35-8758D2F0C630</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MEDICO_PERSONA_id_persona" id="0749B87A-9557-EFC6-3702-CE3948DDEB81">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>0C5054E9-2BB8-0A9F-42E6-ACECD1273819</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4EE15711-DCDD-F655-1081-7C3F22721F6A" referredColumn="FAC5AA52-E7C2-946F-285B-12DA0DE0A1A0"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E63D68F5-6E9C-3EF4-2723-A685EE3E4AC6" name="RESULTADO_EXAMEN_PK">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>09938441-79EE-EF48-F343-AFE8341B86EB</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3A5F0FC1-C775-33F2-67E2-85D675BCB580"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="48183272-852F-472F-8058-FED09F819B4F" name="RESULTADO_EXAMEN_SOLICITUD_EXAMEN_id_solicitud_UN">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>CEA5269E-D93B-46D1-702E-F50724B283AA</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23431006-ED76-42A1-CEAF-04C926BD9D32"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="17D87B76-3B3D-CC8C-B782-F13571D67531" name="IX_RES_EX_SOLICITUD">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>2F0375EB-28BE-D52F-8586-174C2143CD2A</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23431006-ED76-42A1-CEAF-04C926BD9D32"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3AB25820-8DFF-A117-C65E-40CC1FB2E8D6" name="IX_RES_EX_VALIDADOR">
+<sourceDDLFile>ddl_completo_corregido.sql</sourceDDLFile>
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<importedID>06977473-99AD-4ABA-56BD-31E3B7E3B48C</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0749B87A-9557-EFC6-3702-CE3948DDEB81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="27FFB774-29D3-D056-D9D8-F475C5B0ED70" name="RESULTADO_EXAMEN_MEDICO_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0749B87A-9557-EFC6-3702-CE3948DDEB81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AC4FFFF3-BF38-9D13-796C-9BAA8E6802E2" name="RESULTADO_EXAMEN_SOLICITUD_EXAMEN_FK">
+<createdBy>cristian</createdBy>
+<createdTime>2025-09-14 17:25:45 UTC</createdTime>
+<ownerDesignName>mod_clinica_universitaria</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23431006-ED76-42A1-CEAF-04C926BD9D32"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
